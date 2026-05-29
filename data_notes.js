@@ -1,0 +1,28 @@
+// Thông tin tham khảo theo ngày (dd/mm/yyyy -> note)
+const NOTES_DATA = {
+"01/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"02/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"03/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"04/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"05/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"06/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"07/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"08/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"09/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"10/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"11/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"12/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"13/02/2026":"Lượng hàng cồng kềnh, hàng nặng cao gây quá tải",
+"14/02/2026":"Nghỉ Tết âm lịch","15/02/2026":"Nghỉ Tết âm lịch","16/02/2026":"Nghỉ Tết âm lịch",
+"17/02/2026":"Nghỉ Tết âm lịch","18/02/2026":"Nghỉ Tết âm lịch","19/02/2026":"Nghỉ Tết âm lịch","20/02/2026":"Nghỉ Tết âm lịch",
+"03/03/2026":"Event 3/3: SL thấp hơn dự báo, NS giảm, Cost tăng",
+"04/03/2026":"Event 3/3: SL thấp hơn dự báo, NS giảm, Cost tăng",
+"05/03/2026":"Event 3/3: SL thấp hơn dự báo, NS giảm, Cost tăng",
+"06/03/2026":"Event 3/3: SL thấp hơn dự báo, NS giảm, Cost tăng",
+"07/03/2026":"Event 3/3: SL thấp hơn dự báo, NS giảm, Cost tăng",
+"08/03/2026":"Event 3/3: SL thấp hơn dự báo, NS giảm, Cost tăng",
+"09/03/2026":"Event 3/3: SL thấp hơn dự báo, NS giảm, Cost tăng",
+"26/04/2026":"Ngày Lễ, hạn chế sử dụng lao động thời vụ",
+"30/04/2026":"Ngày Lễ, hạn chế sử dụng lao động thời vụ",
+"01/05/2026":"Ngày Lễ, hạn chế sử dụng lao động thời vụ"
+};
